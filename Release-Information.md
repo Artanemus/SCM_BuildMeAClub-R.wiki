@@ -12,7 +12,7 @@ Additional attributes (IsArchived, CreatedOn) for tables ContactNum and House.
 
 Special attribute EnableSimpleDisqualification (ON), EnableMemberShipStr (OFF) in table SwimClub.
 
-Table MembershipType renamed to SwimmerClass and schema change. Now parented to SwimClub. (Let you sort entrants, for heats, on classification type.)
+Table MembershipType renamed to SwimmerClass and schema change. Now cild of SwimClub. (Let you sort entrants, for heats, on classification type.)
 
 ### V1.5.2.0
 
