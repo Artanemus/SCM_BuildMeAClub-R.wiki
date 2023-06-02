@@ -8,6 +8,12 @@ This will have major changes to the members schema. Fundamental changes that pus
 
 This version introduces **Teamed Events**. SwimClubMeet_32bit_v1.7.0.0 will be released to reveal this feature. I may implement database triggers in this version of the model. (Generally I like to handle this in the application code.)
 
+Additional attributes (IsArchived, CreatedOn) for tables ContactNum and House.
+
+Special attribute EnableSimpleDisqualification in table SwimClub.
+
+Table MembershipType renamed to SwimmerClass and schema change. Now parented to SwimClub. (Let you sort entrants, for heats, on classification type.)
+
 ### V1.5.2.0
 
 This version has scheduling for events, club logos, additional house attributes, modified object permissions, FINA's disqualification codes and improved relationship names. 
