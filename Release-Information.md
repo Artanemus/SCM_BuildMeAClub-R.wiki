@@ -10,7 +10,7 @@ This version introduces **Teamed Events**. SwimClubMeet_32bit_v1.7.0.0 will be r
 
 Additional attributes (IsArchived, CreatedOn) for tables ContactNum and House.
 
-Special attribute EnableSimpleDisqualification in table SwimClub.
+Special attribute EnableSimpleDisqualification (ON), EnableMemberShipStr (OFF) in table SwimClub.
 
 Table MembershipType renamed to SwimmerClass and schema change. Now parented to SwimClub. (Let you sort entrants, for heats, on classification type.)
 
