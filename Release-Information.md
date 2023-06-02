@@ -24,7 +24,7 @@ SwimClubMeet_32bit_v1.5.5.2 is happy to run on this version, even though not all
 
 ### V1.5.1.0
 
-This was the first official GitHub release of the SwimClubMeet database. The SCM project had been running for over two years when this was placed onto GitHub for public consumption.
+This was the first official GitHub release of the SwimClubMeet database. The SCM project had already been running for over two years, prior to being made public on GitHub.
 
 ### V1.0.0.0
 
