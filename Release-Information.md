@@ -2,7 +2,7 @@
 
 ### V2.0.0.0
 
-This will have major changes to the members schema. Fundamental changes that push the model towards multi-club support. This is required to prepare for the SCM-Carnival application. If you run 'summer LCM' and 'winter SCM' sessions then you will be very interested. Will I write an SCM_UpdateDatabase app for this model - don't know - seems like a lot of work. What are your thoughts?
+This will have major changes to the members schema. Fundamental changes that push the model towards multi-club support. This is required to prepare for the SCM-Carnival application. If you run 'summer LCM' and 'winter SCM' sessions then you will be interested in these changes. Will I write an SCM_UpdateDatabase app for this model - don't know - seems like a lot of work. What are your thoughts?
 
 ### V1.5.3.0
 
@@ -10,7 +10,7 @@ This version introduces **Teamed Events**. SwimClubMeet_32bit_v1.7.0.0 will be r
 
 ### V1.5.2.0
 
-This version has scheduling for events, club logos, FINA's disqualification codes. 
+This version has scheduling for events, club logos, additional house attributes, modified object permissions, FINA's disqualification codes and improved relationship names. 
 
 SwimClubMeet_32bit_v1.5.5.2 and above will run on this version. All other SCM apps, as of 26/03/2023, will run on this version. 
 
@@ -18,7 +18,7 @@ NOTE: Disqualification codes will not appear in any SCM app. (SwimClubMeet_32bit
 
 ### V1.5.1.1
 
-This version fixed a few issues that 'I got wrong'🤔. Minor fixes. Mostly to do with 'BITS' assigned to 'ALLOW NULLS'.
+This version fixed a few issues that 'I got wrong'🤔. Minor fixes. Mostly to do with 'BITS' assigned to 'ALLOW NULLS'. Plus some scalar functions were optimized.
 
 SwimClubMeet_32bit_v1.5.5.2 is happy to run on this version, even though not all the DB fields are available. (It has additional routines to test for the existence of features. If they aren't found then they won't be reveal in the UI.) All other SCM apps, as of 02/06/2023, will run on this version.
 
@@ -28,5 +28,5 @@ This was the first official GitHub release of the SwimClubMeet database. The SCM
 
 ### V1.0.0.0
 
-When I first wrote the application and gave it to my local swimming club the app didn't have a version number. As time went by, more clubs and schools asked if they could use the application. At this point I was handling the updating of each version with individual update scripts. I realized I needed to formalize the versioning. V1.0.0.0 is the apps birth.  
+When I first wrote the application and gave it to my local swimming club the app didn't have a version number. As time went by, more clubs and schools asked if they could use the application. At this point I was handling the updating of each version with individual update scripts. V1.0.0.0 is the apps birth.  
 
