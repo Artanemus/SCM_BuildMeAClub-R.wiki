@@ -1,6 +1,6 @@
 ## Version Information
 
-### V2.0.0.0
+### V?.0.0.0
 
 This will have major changes to the members schema. Fundamental changes that push the model towards multi-club support. This is required to prepare for the SCM-Carnival application. If you run 'summer LCM' and 'winter SCM' sessions then you will be interested in these changes. 
 
