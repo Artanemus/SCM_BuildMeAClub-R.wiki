@@ -2,7 +2,7 @@
 
 ***
 
-### [Version Information.](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Release-Information)
+### [Release Information.](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Release-Information)
 
 The history of each database version and other miscellaneous notes. (Might be helpful. 😉)
 
