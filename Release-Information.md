@@ -1,46 +1,35 @@
 ## Version Information
 
-### V?.0.0.0
+## Database and application match-up
 
-This will have major changes to the members schema. Fundamental changes that push the model towards multi-club support. This is required to prepare for the SCM-Carnival application. If you run 'summer LCM' and 'winter SCM' sessions then you will be interested in these changes. 
+|DB version|NOTES|SwimClubMeet|Marshall|TimeKeeper|Nominate|Member|LeaderBoard|MoreReports|Carnival|
+|----------|----|------------|--------|----------|--------|------|-----------|-----------|-----------|
+|1.0.0.0 | Birth of app 2019 | 1.0 | | | | | |
+|1.1.5.0 | GitHub release | 1.4 (1.5.5.0) | | | | | |
+|1.1.5.1 | New heat navigation bar | 1.5 (1.5.5.0) | | | | | |
+|1.1.5.2 | FINA codes + scheduled events| 1.6 (1.5.5.2) | | | | | |
+|1.1.5.3 | Team events | 1.7 (1.5.5.3)| | | | | |
+|1.1.5.4 | Report builder + import/export |  | | | | | |
+|1.1.5.5 | Pool timing pad integration |  | | | | | |
+|2.0 | Multi-Club & Carnival support |  | | | | | |
+|
 
-The MSSQL SwimClubMeet database model is assigned the version 2.0.0.0 in the SCMSystem table. 
 
-### V1.5.3.0
+### V1.1.5.3
 
-This version introduces **Teamed Events**. SwimClubMeet_32bit_v1.7.0.0 will be released to reveal this feature. I may implement database triggers in this version of the model. (Generally I like to handle this in the application code.)
+This version introduces **Teamed Events**. Additional attributes (IsArchived, CreatedOn) for tables ContactNum and House. Special attribute EnableSimpleDisqualification (ON), EnableMemberShipStr (OFF) in table SwimClub. Table MembershipType renamed to SwimmerClass and schema change. Now child of SwimClub. (Let you sort entrants, for heats, on classification type.) The MSSQL SwimClubMeet database model is assigned the version 1.1.5.3 in the SCMSystem table.
 
-Additional attributes (IsArchived, CreatedOn) for tables ContactNum and House.
+### V1.1.5.2
 
-Special attribute EnableSimpleDisqualification (ON), EnableMemberShipStr (OFF) in table SwimClub.
+Scheduling for events, club logos, additional house attributes, modified object permissions, FINA's disqualification codes and improved relationship names. The MSSQL SwimClubMeet database model is assigned the version 1.1.5.2 in the SCMSystem table.
 
-Table MembershipType renamed to SwimmerClass and schema change. Now cild of SwimClub. (Let you sort entrants, for heats, on classification type.)
+### V1.1.5.1
 
-The MSSQL SwimClubMeet database model is assigned the version 1.1.5.3 in the SCMSystem table.
+This version fixed a few issues that 'I got wrong'🤔. Minor fixes. Mostly to do with 'BITS' assigned to 'ALLOW NULLS'. Plus some scalar functions were optimized. The MSSQL SwimClubMeet database model is assigned the version 1.1.5.1 in the SCMSystem table.
 
-### V1.5.2.0
+### V1.1.5.0
 
-This version has scheduling for events, club logos, additional house attributes, modified object permissions, FINA's disqualification codes and improved relationship names. 
-
-SwimClubMeet_32bit_v1.5.5.2 and above will run on this version.
-
-NOTE: Disqualification codes will appear in SwimClubMeet_32bit_v1.6.0.0 and SCM_Marshall_64bit_v.2.2.0.0.  (WIP)
-
-The MSSQL SwimClubMeet database model is assigned the version 1.1.5.2 in the SCMSystem table.
-
-### V1.5.1.1
-
-This version fixed a few issues that 'I got wrong'🤔. Minor fixes. Mostly to do with 'BITS' assigned to 'ALLOW NULLS'. Plus some scalar functions were optimized.
-
-SwimClubMeet_32bit_v1.5.5.2 is happy to run on this version, even though not all the DB fields are available. (It has additional routines to test for the existence of features. If they aren't found then they won't be reveal in the UI.)
-
-The MSSQL SwimClubMeet database model is assigned the version 1.1.5.1 in the SCMSystem table.
-
-### V1.5.1.0
-
-This was the first official GitHub release of the SwimClubMeet database. The SCM project had already been running for over two years, prior to being made public on GitHub.
-
-The MSSQL SwimClubMeet database model is assigned the version 1.1.5.1 in the SCMSystem table.
+This was the first official GitHub release of the SwimClubMeet database. The SCM project had already been running a local swimming clubs for over two years. The MSSQL SwimClubMeet database model is assigned the version 1.1.5.0 in the SCMSystem table.
 
 ### V1.0.0.0
 
