@@ -10,7 +10,11 @@ How to use BuildMeAClub to build the SwimClubMeet database. (Definately helpful.
 
 How to manually build a SwimClubMeet database using the **Build Script** and **SQL Server Management Studio**. (Helpful if you know stuff. )
 
-### [Release Information.](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Change-Log)
+### [Version Info.](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Version-Info)
+
+What SCM core/utility **application(s)** runs on what SCM MS SQLEXPRESS **database version**. (Definitely most helpful.)
+
+### [Change Log.](https://github.com/Artanemus/SCM_BuildMeAClub-R/wiki/Change-Log)
 
 The history of each database version and other miscellaneous notes. (Might be helpful. 😉)
 
