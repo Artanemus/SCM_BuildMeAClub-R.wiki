@@ -10,15 +10,15 @@ All build scripts are help in the SCM_ERStudio BMAC_SCRIPTS folder. This is a pr
 - Here you will find individual folder containing SQL scripts of various SwimClubMeet database versions.
 
 #### Method 2
-- Become a sponsor of the SCM Project and receive the latest versions. 
+- Become a tier 1 sponsor of the SCM Project and receive the latest ERStudio version and SQL scripts. 
 
 ***
 #### MANUAL INSTALLATION STEPS
 
 - Run **Miscrosoft's SQL Server Management Studio** (MSSMS). 
-- Check that the SwimClubMeet database isn't already installed on MS SQLEXPRESS.  (wit: MSSMS navigator panel.)
-- Navigate to the correct sub-folder within the BMAC_SCRIPTS folder. (wit: Select the version to install.)
-- NOTE: The most recent version have a single SQL script. Drag and drop the script onto **MSSMS** desktop. 
+- Check that the SwimClubMeet database isn't already installed on MS SQLEXPRESS.  (wit: view MSSMS navigator panel.)
+- In explorer, navigate to the correct sub-folder within the BMAC_SCRIPTS folder. (wit: Select the version to install.)
+- NOTE: The most recent versions now have a single SQL script. Drag and drop the script onto **MSSMS** desktop. 
 - Run the script by clicking the execute button.
 - Done
 
