@@ -1,5 +1,3 @@
-## Version Information
-
 ## Database and application match-up
 
 |DB version|NOTES|SwimClubMeet|Marshall|TimeKeeper|Nominate|Member|LeaderBoard|MoreReports|Carnival|
