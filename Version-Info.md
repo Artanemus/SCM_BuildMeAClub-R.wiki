@@ -3,8 +3,8 @@
 |DB version|NOTES|SwimClubMeet|Marshall|TimeKeeper|Nominate|Member|LeaderBoard|MoreReports|Carnival|
 |----------|----|------------|--------|----------|--------|------|-----------|-----------|-----------|
 |1.0.0.0 | Birth of app 2019 | 1.0 | | | | | |
-|1.1.5.0 | GitHub release | 1.4 | | | | | |
-|1.1.5.1 | New heat navigation bar | 1.5 (1.5.5.0 - 1.5.5.1) | | | | | |
+|1.1.5.0 | GitHub release | 1.4 (published as v1.5.5.0) | | | | | |
+|1.1.5.1 | New heat navigation bar | 1.5 (v1.5.5.0 - v1.5.5.1) | | | | | |
 |1.1.5.2 | FINA codes + scheduled events| 1.6 (1.5.5.2) | | | | | |
 |1.1.5.3 | Team events | 1.7 (1.5.5.3)| | | | | |
 |1.1.5.4 | Report builder + import/export |  | | | | | |
