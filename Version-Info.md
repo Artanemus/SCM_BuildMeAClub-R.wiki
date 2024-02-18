@@ -12,3 +12,6 @@
 |2.0 | Multi-Club & Carnival support |  | | | | | | |
 |
 
+
+1.1.5.2 - SCM_SwimClubMeet_x32_v1.5.2.0.exe and SCM_SwimClubMeet_x32_v1.5.5.1.exe will not display Fina codes, club logo or schedule column. Database is designed to run with SCM_SwimClubMeet_x32_v1.5.5.2.exe. 
+
