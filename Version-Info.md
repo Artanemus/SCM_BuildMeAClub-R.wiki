@@ -2,7 +2,7 @@
 
 |DB version|NOTES|SwimClubMeet|Marshall|TimeKeeper|Nominate|Member|LeaderBoard|MoreReports|Carnival|BuildMeAClub|UpdateDatabase|
 |----------|----|------------|--------|----------|--------|------|-----------|-----------|-----------|-----------|-----------|
-|1.0.0.0 | Birth of app 2019 | v1.5.1.0 | | | | | | |
+|1.1.0.0 | Birth of app 2019 | v1.5.1.0 | | | | | | |
 |1.1.5.0 | GitHub release | v1.5.2.0 | v2.1.2.0 |v2.2.3.1 |v1.0.0.0 | | | |
 |1.1.5.1 | New table permissions | v1.5.2.0 v1.5.3.0 v1.5.4.0 v1.5.5.0 v1.5.5.1 | v2.1.2.1-v2.1.2.2|v2.2.3.2-v2.2.3.3 |v1.0.1.0-v1.0.2.0 | | | |
 |1.1.5.2 | FINA codes + scheduled events| v1.5.2.0 v1.5.3.0 v1.5.4.0 v1.5.5.0 v1.5.5.1 v1.5.5.2 | | | | | | |
