@@ -16,7 +16,7 @@
 
 1.1.5.1 - Runs best on SCM_SwimClubMeet_x32_v1.5.5.1.exe
 
-1.1.5.2 - SCM_SwimClubMeet_x32_v1.5.2.0.exe thru to SCM_SwimClubMeet_x32_v1.5.5.1.exe will not display Fina codes, club logo or schedule column. Database is designed to run with SCM_SwimClubMeet_x32_v1.5.5.2.exe. 
+1.1.5.2 - Runs best on SCM_SwimClubMeet_x32_v1.5.5.3.exe. 
 
 1.1.5.3 - Currently in PRE-RELEASE. SCM_SwimClubMeet_x32_v1.7.0.4.exe runs on this pre-release. Earlier version may not.
 
