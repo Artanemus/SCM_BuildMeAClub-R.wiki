@@ -7,10 +7,11 @@ All build scripts are help in the SCM_ERStudio BMAC_SCRIPTS folder. This is a pr
 #### Method 1
 - Install the latest version of SCM_BuildMeAClub.
 - After install, navigate to `#PROGRAMFILES#`\Artanemus\BuildMeAClub\BMAC_SCRIPTS.
-- Here you will find individual folder containing SQL scripts of various SwimClubMeet database versions.
+- Located are sub-folders containing SQL scripts of various SwimClubMeet database versions. Use Miscrosoft's Server Management Studio to execute these scripts. (Azure Data Studio and other like applications can also execute these SQL scripts)
+- Side note: As of version SwimClubMeet_v1.7.1.0.exe these SQL scripts are also copied to the application's folder after install.
 
 #### Method 2
-- Become a tier 1 sponsor of the SCM Project and receive the latest ERStudio version and SQL scripts. 
+- (When made available on Ko-fi) ...  Become a tier 1 sponsor and receive the latest ERStudio SCM project which includes build methods for the MSSQL scripts. 
 
 ***
 #### MANUAL INSTALLATION STEPS
